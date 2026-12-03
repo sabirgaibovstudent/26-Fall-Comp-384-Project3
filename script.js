@@ -14,6 +14,30 @@
       // His name is Lil Bambino, he starts at weight 54 and Happiness(squeaks bpm) 66.
       var pet_info = {name:"Lil Bambino", weight:54, happiness:66, pets: 5};
     
+    console.info("Pet project started", pet_info);
+    console.log("Current pet:", pet_info.name);
+    console.warn("Demo warning: hunger checking is active.");
+    console.error("Demo error log — this message does not throw an exception.");
+
+    console.table([
+      { action: "Feed", happinessChange: 4, weightChange: 4 },
+      { action: "Play", happinessChange: 4, weightChange: -2 },
+      { action: "Exercise", happinessChange: -1, weightChange: -4 },
+      { action: "Pet", happinessChange: 5, weightChange: 0, petsChange: 1 }
+    ]);
+
+    console.group("Lil Bambino's starting status");
+    console.log("Name:", pet_info.name);
+    console.log("Weight:", pet_info.weight);
+    console.log("Happiness:", pet_info.happiness);
+    console.log("Pets:", pet_info.pets);
+    console.groupEnd();
+
+    console.log(
+      "%cSabir's CIT 384 Lil Bambino Console Demo",
+      "color: white; background: #f97316; padding: 4px 8px; font-weight: bold;"
+    );
+
     // feeds the pet, increases it by 4 and gives 4 weight then checks/updates the outcome.
       function clickedFeedButton() {
         pet_info.happiness += 4;
@@ -40,7 +64,7 @@
         checkAndUpdatePetInfoInHtml();
         // visual cue notification requirement, just spits out pre-written sentence anytime u click it
       }
-
+    // button to pet bambino, inccreases happiness by 5 and adds pet amount by 1.
       function clickedPetButton() {
         pet_info.happiness += 5;
         pet_info.pets += 1;
