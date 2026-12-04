@@ -17,7 +17,7 @@
     // feeds the pet, increases it by 4 and gives 4 weight then checks/updates the outcome.
       function clickedFeedButton() {
         pet_info.happiness += 4;
-        pet_info.weight -= 4;
+        pet_info.weight += 4;
         $('.talkoption').text("'FOOD. DELICIOUS'");
         checkAndUpdatePetInfoInHtml();
         // visual cue notification requirement, just spits out pre-written sentence anytime u click it
