@@ -13,30 +13,6 @@
     
       // His name is Lil Bambino, he starts at weight 54 and Happiness(squeaks bpm) 66.
       var pet_info = {name:"Lil Bambino", weight:54, happiness:66, pets: 5};
-    
-    console.info("Pet project started", pet_info);
-    console.log("Current pet:", pet_info.name);
-    console.warn("Demo warning: hunger checking is active.");
-    console.error("Demo error log — this message does not throw an exception.");
-
-    console.table([
-      { action: "Feed", happinessChange: 4, weightChange: 4 },
-      { action: "Play", happinessChange: 4, weightChange: -2 },
-      { action: "Exercise", happinessChange: -1, weightChange: -4 },
-      { action: "Pet", happinessChange: 5, weightChange: 0, petsChange: 1 }
-    ]);
-
-    console.group("Lil Bambino's starting status");
-    console.log("Name:", pet_info.name);
-    console.log("Weight:", pet_info.weight);
-    console.log("Happiness:", pet_info.happiness);
-    console.log("Pets:", pet_info.pets);
-    console.groupEnd();
-
-    console.log(
-      "%cSabir's CIT 384 Lil Bambino Console Demo",
-      "color: white; background: #f97316; padding: 4px 8px; font-weight: bold;"
-    );
 
     // feeds the pet, increases it by 4 and gives 4 weight then checks/updates the outcome.
       function clickedFeedButton() {
@@ -137,4 +113,35 @@
         $('.weight').text(pet_info['weight']);
         $('.happiness').text(pet_info['happiness']);
         $('.pets').text(pet_info['pets']);
-      }
+    }
+    // console info that shows the projets started based off pet info.
+      console.info("Pet project started", pet_info);
+
+    // displays the current pets name
+      console.log("Current pet:", pet_info.name);
+
+    // warning log that tells the user that the pet is hungry and needs to be fed, but does not throw an exception.
+      console.warn("Warning Log: hunger checking is active.");
+
+    // error log, if the page is opened onn console it'll display this error.
+      console.error("Error Log — this message does not throw an exception.");
+
+    // console table, show's the 4 attributes of lil bambino
+      console.table([
+        { action: "Feed", happinessChange: 4, weightChange: 4 },
+        { action: "Play", happinessChange: 4, weightChange: -2 },
+        { action: "Exercise", happinessChange: -1, weightChange: -4 },
+        { action: "Pet", happinessChange: 5, weightChange: 0, petsChange: 1 }
+    ]);
+
+      console.group("Lil Bambino's starting status");
+      console.log("Name:", pet_info.name);
+      console.log("Weight:", pet_info.weight);
+      console.log("Happiness:", pet_info.happiness);
+      console.log("Pets:", pet_info.pets);
+      console.groupEnd();
+
+      console.log(
+        "%cSabir's CIT 384 Lil Bambino Console Demo",
+        "color: white; background: #A81C00; padding: 4px 8px; font-weight: bold;"
+    );
