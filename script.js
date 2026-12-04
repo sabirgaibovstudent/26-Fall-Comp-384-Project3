@@ -17,7 +17,7 @@
     // feeds the pet, increases it by 4 and gives 4 weight then checks/updates the outcome.
       function clickedFeedButton() {
         pet_info.happiness += 4;
-        pet_info.weight += 4;
+        pet_info.weight -= 4;
         $('.talkoption').text("'FOOD. DELICIOUS'");
         checkAndUpdatePetInfoInHtml();
         // visual cue notification requirement, just spits out pre-written sentence anytime u click it
@@ -133,7 +133,7 @@
         { action: "Exercise", happinessChange: -1, weightChange: -4 },
         { action: "Pet", happinessChange: 5, weightChange: 0, petsChange: 1 }
     ]);
-
+    // console group,shows the starting points (the ones i set in code) of the pet's attributes, name, weight, happiness, and pets.
       console.group("Lil Bambino's starting status");
       console.log("Name:", pet_info.name);
       console.log("Weight:", pet_info.weight);
@@ -141,6 +141,7 @@
       console.log("Pets:", pet_info.pets);
       console.groupEnd();
 
+    // generates a log automatically that says below in white text with a red background and padding w bold font
       console.log(
         "%cSabir's CIT 384 Lil Bambino Console Demo",
         "color: white; background: #A81C00; padding: 4px 8px; font-weight: bold;"
